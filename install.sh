@@ -1,6 +1,4 @@
 #!/bin/sh
-# SPDX-License-Identifier: GPL-3.0-or-later
-#
 # gamesteam installer for non-NixOS Linux distributions. Installs the script,
 # man page, and shell completions (bash/zsh/fish), and offers to install the
 # optional runtime dependencies with your package manager.

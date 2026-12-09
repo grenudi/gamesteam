@@ -1,5 +1,4 @@
 # shellcheck shell=bash
-# SPDX-License-Identifier: GPL-3.0-or-later
 # bash completion for gamesteam
 
 _gamesteam() {

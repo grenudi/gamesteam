@@ -1,6 +1,4 @@
 #!/bin/sh
-# SPDX-License-Identifier: GPL-3.0-or-later
-#
 # Remove gamesteam (script, man page, and bash/zsh/fish completions) installed
 # by install.sh, from both user and system locations. Runtime dependencies
 # (gamescope, gamemode, mangohud, power-profiles-daemon) are left installed.

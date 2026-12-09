@@ -1,5 +1,3 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
-#
 # module.nix — NixOS module for gamesteam.
 #
 # Builds gamesteam against the *consuming* system's pkgs (via callPackage), so
