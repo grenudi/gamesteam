@@ -253,14 +253,6 @@ options.
 - `services.power-profiles-daemon` conflicts with TLP; see the module option
   above.
 
-## License
+## Licence
 
-GPL-3.0-or-later. Add the license text as `LICENSE` when you publish:
-
-```sh
-curl -fsSL https://www.gnu.org/licenses/gpl-3.0.txt -o LICENSE
-```
-
-(or pick "GNU General Public License v3.0" in GitHub's license picker). Replace
-the `YOUR NAME <idunerg@gmail.com>` placeholder in the copyright headers of
-`gamesteam.sh` and `gamesteam.1`, and `grenudi` throughout.
+[0BSD](LICENSE).

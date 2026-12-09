@@ -1,5 +1,4 @@
 #compdef gamesteam
-# SPDX-License-Identifier: GPL-3.0-or-later
 # zsh completion for gamesteam
 
 _gamesteam() {

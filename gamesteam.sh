@@ -1,8 +1,5 @@
 #!/usr/bin/env bash
 #
-# SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 YOUR NAME <idunerg@gmail.com>
-#
 # gamesteam — universal, GPU-aware Steam/Proton launch wrapper
 # ===========================================================================
 # Applies GPU- and system-tuned environment, runs a game under gamemode, and

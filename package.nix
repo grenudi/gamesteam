@@ -1,5 +1,3 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
-#
 # package.nix — builds the gamesteam wrapper from a package set.
 # callPackage-compatible: `pkgs.callPackage ./package.nix { }`.
 #
@@ -32,7 +30,7 @@ runCommandLocal "gamesteam"
   meta = {
     description = "Universal, GPU-aware Steam/Proton launch wrapper (gamemode + power profile; optional gamescope)";
     homepage = "https://github.com/grenudi/gamesteam";
-    license = lib.licenses.gpl3Plus;
+    license = lib.licenses.bsd0;
     platforms = lib.platforms.linux;
     mainProgram = "gamesteam";
   };

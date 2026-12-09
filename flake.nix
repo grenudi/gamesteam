@@ -1,4 +1,3 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
 {
   description = "gamesteam — universal, GPU-aware Steam/Proton launch wrapper for Linux";
 
